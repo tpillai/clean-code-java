@@ -1,5 +1,7 @@
 # Java refactoring videos
 
+**[Watch with video controls](https://tpillai.github.io/clean-code-java/videos/)**
+
 Open a title to play it. Examples are based on this repo's code, mostly shortened.
 
 <details open>
